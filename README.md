@@ -1,16 +1,15 @@
-## Hi there 👋
+# syunyoKP
 
-<!--
-**syunyoKP/syunyoKP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent developer from Japan.
 
-Here are some ideas to get you started:
+## YANAGAMES
+Creator of YANAGAMES - a collection of 16 self-made online board game tables built with Google Apps Script, recreating classic board games as well as original designs for online play.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Game link collection: https://docs.google.com/document/d/1s_51X7NhmP9xZGem0QNMrVPSzmozVQfEs0LacVbuA78/edit?usp=drivesdk
+
+## Other projects
+- Game mods and AI-assisted development projects (Escape from Duckov companion mod, in development)
+- syunyoAI - small AI collaboration projects
+
+## Links
+- X: https://x.com/syunyoKP
